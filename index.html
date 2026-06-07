@@ -147,14 +147,20 @@
             color: white;
             text-decoration: none;
             border-radius: 4px;
-            transition: background 0.3s;
+            transition: all 0.3s ease;
             border: none;
             cursor: pointer;
             font-size: 1rem;
+            font-family: 'Georgia', serif;
         }
 
         .venue-btn:hover {
             opacity: 0.9;
+            transform: scale(1.05);
+        }
+
+        .venue-btn:active {
+            transform: scale(0.98);
         }
 
         footer {
@@ -238,7 +244,7 @@
             <p><strong>Aaga Marriage Hall</strong><br>
             2F3V+C9R, 133, Sai Garden City Rd<br>
             V.kota, Andhra Pradesh 517424</p>
-            <a href="https://maps.app.goo.gl/2saRq84g4Kjj2xpk8" target="_blank" class="venue-btn">View on Google Maps</a>
+            <a href="https://maps.app.goo.gl/2saRq84g4Kjj2xpk8" target="_blank" rel="noopener noreferrer" class="venue-btn">📍 View on Google Maps</a>
         </div>
     </section>
 
@@ -248,7 +254,7 @@
         <div class="story-block">
             <p>We would love to have you celebrate with us!</p>
             <p>Please confirm your attendance by contacting us or filling out the RSVP form.</p>
-            <button class="venue-btn" onclick="alert('RSVP link to be added')">RSVP Now</button>
+            <button class="venue-btn" onclick="alert('RSVP link to be added. Please add your Google Form or contact form link.')">RSVP Now</button>
         </div>
     </section>
 
